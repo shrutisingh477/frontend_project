@@ -37,42 +37,6 @@ The main goal of this project is to make resume analysis easier and help users i
 - PDF.js
 - Vite
 
-## ⚙️ Installation & Setup
-
-**1. Clone the repository**
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd ai-resume-analyzer
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Configure Environment Variables**
-
-Create a `.env` file in the root directory:
-
-```env
-VITE_GEMINI_API_KEY=your_api_key_here
-```
-
-**5. Start the development server**
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal.
-
 ## 🔄 How It Works
 
 1. User uploads a resume in PDF format.
